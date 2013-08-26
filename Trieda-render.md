@@ -5,9 +5,9 @@ Trieda Render sa o to automaticky postará.. Dokonca, okrem generovania menu sa 
 ## Implementácia
 index.php - hlavná stránka
 
-  //inicializacia triedy Render.php
-  include_once "core/Render.php";
-  $Render = new Render();
+Inicializujem triedu Render.php
+include_once "Render.php";
+$Render = new Render();
   
   //inicializacia  
   $Render->nastavBazu("page");  //definuje sa baza v url adrese, ktorá bude prenášať jednotlivé stránky
