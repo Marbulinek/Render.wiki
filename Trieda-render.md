@@ -15,19 +15,19 @@ Inicializacia dodatočných nastavení
   `$Render->nastavStrankuChyby("chyba");` //stránka definovaná ako chybná, musí byť tiež umiestnená medzi ostatnými stránkami
   
   //vygenerujem linky stranky
-  $Render->vytvorLink("O jídelně");
-  $Render->vytvorLink("Provozní řád");
-  $Render->vytvorLink("Ceník stravování");
-  $Render->vytvorLink("Jídelníček");
-  $Render->vytvorLink("Kontakt");
+  `$Render->vytvorLink("O jídelně");`
+  `$Render->vytvorLink("Provozní řád");`
+  `$Render->vytvorLink("Ceník stravování");`
+  `$Render->vytvorLink("Jídelníček");`
+  `$Render->vytvorLink("Kontakt");`
   
   //vygenerujem navigator  A)
-  $Render->renderNavigator();
+  `$Render->renderNavigator();`
   
-  //ALEBO PRE PODPORU .HTACCESS (napr. 'http://example.sk/o-nas') B) 
-  $Render->renderSEONavigator();
+  //ALEBO PRE PODPORU .HTACCESS (napr. 'http://example.eu/o-nas') B) 
+  `$Render->renderSEONavigator();`
   
   //vygenerujem menu
-  $Render->renderMenu();
+  `$Render->renderMenu();`
   
   //uistite sa, ze mate vytvoreny priecinok stranky a vnom subory (napr. chyba.php, domov.php, atd...)
