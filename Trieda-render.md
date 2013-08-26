@@ -11,7 +11,9 @@ Inicializujem triedu Render.php
   
 Inicializacia dodatočných nastavení
   `$Render->nastavBazu("page");`  //definuje sa baza v url adrese, ktorá bude prenášať jednotlivé stránky
+
   `$Render->nastavPriecinokStranok("stranky");`  //priečinok na disku, v ktorom sú uložené stránky potrebné na načítavanie
+
   `$Render->nastavStrankuChyby("chyba");` //stránka definovaná ako chybná, musí byť tiež umiestnená medzi ostatnými stránkami
   
   //vygenerujem linky stranky
