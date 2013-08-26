@@ -6,13 +6,13 @@ Trieda Render sa o to automaticky postará.. Dokonca, okrem generovania menu sa 
 index.php - hlavná stránka
 
 Inicializujem triedu Render.php
-include_once "Render.php";
-$Render = new Render();
+`include_once "Render.php";`
+`$Render = new Render();`
   
-  //inicializacia  
-  $Render->nastavBazu("page");  //definuje sa baza v url adrese, ktorá bude prenášať jednotlivé stránky
-  $Render->nastavPriecinokStranok("stranky");  //priečinok na disku, v ktorom sú uložené stránky potrebné na načítavanie
-  $Render->nastavStrankuChyby("chyba"); //stránka definovaná ako chybná, musí byť tiež umiestnená medzi ostatnými stránkami
+Inicializacia dodatočných nastavení
+  `$Render->nastavBazu("page");`  //definuje sa baza v url adrese, ktorá bude prenášať jednotlivé stránky
+  `$Render->nastavPriecinokStranok("stranky");`  //priečinok na disku, v ktorom sú uložené stránky potrebné na načítavanie
+  `$Render->nastavStrankuChyby("chyba");` //stránka definovaná ako chybná, musí byť tiež umiestnená medzi ostatnými stránkami
   
   //vygenerujem linky stranky
   $Render->vytvorLink("O jídelně");
